@@ -55,29 +55,5 @@ namespace Exercise.Service
             // TODO
             throw new NotImplementedException();
         }
-        
-        
-        
-        /// <summary>
-        /// Question 4: Debugging exercise
-        /// Requirements:
-        /// - Review this method and identify logical issues
-        /// - Explain why it fails in certain scenarios
-        /// - Suggest corrections to make it robust
-        /// </summary>
-        /// <returns>The department with the highest average salary.</returns>
-        /// <exception cref="InvalidOperationException">Thrown if the employee's list is empty.</exception>
-        public Employee GetTopDepartmentHead()
-        {
-            // Attempt to find the "top department head" by average salary
-            var avgSalary = _employees.Average(e => e.Salary);
-
-            var topDept = _employees
-                .GroupBy(e => e.Department)
-                .OrderBy(g => g.Average(e => e.Salary)) 
-                .First();
-            
-            return topDept.First();
-        }
     }
 }

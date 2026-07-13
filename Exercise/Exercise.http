@@ -17,7 +17,3 @@ GET {{Exercise_HostAddress}}/api/employees/highest-hierarchy
 Accept: application/json
 
 ###
-
-### Top department head (debugging exercise)
-GET {{Exercise_HostAddress}}/api/employees/top-department-head
-Accept: application/json

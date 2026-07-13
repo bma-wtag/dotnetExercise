@@ -43,10 +43,4 @@ app.MapGet("/api/employees/highest-hierarchy", () =>
     return Results.Ok(service.GetHighestHierarchyManagerName());
 });
 
-// Question 4
-app.MapGet("/api/employees/top-department-head", () =>
-{
-    return Results.Ok(service.GetTopDepartmentHead());
-});
-
 app.Run();

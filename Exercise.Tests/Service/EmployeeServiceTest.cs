@@ -61,18 +61,5 @@ namespace Exercise.Tests.Service
             
             Assert.Equal("Frank", result);
         }
-
-
-        [Fact]
-        public void _04_GetTopDepartmentHead_ReturnsEmployee()
-        {
-            var employees = BuildSampleEmployees();
-            var service = new EmployeeService(employees);
-
-            var result = service.GetTopDepartmentHead();
-
-            Assert.NotNull(result);
-            Assert.IsType<Employee>(result);
-        }
     }
 }
