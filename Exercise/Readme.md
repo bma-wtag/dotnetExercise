@@ -38,12 +38,3 @@ Requirements:
 - Handle edge cases (no employees, ties).
 
 ---
-
-### Question 4 – Top Department Head (Debugging Exercise)
-
-Endpoint: `GET /api/employees/top-department-head`  
-Requirements:
-
-- Review the method and identify logical issues.
-- Suggest corrections to make it robust.
----
